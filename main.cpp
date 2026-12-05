@@ -13,15 +13,21 @@ double distance(double v, double t) {
     return v*t;
 }
 
+// Скорость на участке расстоянием s за время t
+double speed(double s, double t) {
+    return s/t;
+}
+
 
 // ===== Главная функция: меню =====
 int main() {
     int choice;
-    double v, t;
+    double v, t, s;
 
     do {
-        cout << "\n === Вариант 21: Расчёты для равномерного движения\n";
+        cout << "\n === Вариант 21: Расчёты для равномерного движения ===\n";
         cout << "1. Расстояние\n";
+        cout << "2. Скорость\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
@@ -31,6 +37,11 @@ int main() {
                 cout << "Введите скорость v и время t: ";
                 cin >> v >> t;
                 cout << "Пройденное расстояние = " << distance(v, t) << "\n";
+                break;
+            case 2:
+                cout << "Введите расстояние s и время t ";
+                cin >> s >> t;
+                cout << "Скорость = " << speed(s, t) << "\n";
                 break;
             case 0:
                 cout << "Работа завершена.\n";
