@@ -1,0 +1,43 @@
+// Лабораторная работа №1 Вариант 21.
+// Выполнил: Савицкий С. В., группа ПИ-64.
+
+#include <iostream>
+#include <clocale>
+#include <windows.h>
+using namespace std;
+
+// ===== Расчётные функции варианта =====
+
+// Расстояние, пройденное за время t со скоростью v
+double distance(double v, double t) {
+    return v*t;
+}
+
+
+// ===== Главная функция: меню =====
+int main() {
+    int choice;
+    double v, t;
+
+    do {
+        cout << "\n === Вариант 21: Расчёты для равномерного движения\n";
+        cout << "1. Расстояние\n";
+        cout << "0. Выход\n";
+        cout << "Выберите пункт: ";
+        cin >> choice;
+
+        switch (choice) {
+            case 1:
+                cout << "Введите скорость v и время t: ";
+                cin >> v >> t;
+                cout << "Пройденное расстояние = " << distance(v, t) << "\n";
+                break;
+            case 0:
+                cout << "Работа завершена.\n";
+                break;
+            default:
+                cout << "Ошибка. Такого пункта нет.\n";
+        }
+    } while (choice != 0);
+    return 0;
+}
