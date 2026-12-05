@@ -2,8 +2,6 @@
 // Выполнил: Савицкий С. В., группа ПИ-64.
 
 #include <iostream>
-#include <clocale>
-#include <windows.h>
 using namespace std;
 
 // ===== Расчётные функции варианта =====
